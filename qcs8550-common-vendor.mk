@@ -702,6 +702,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qconfig@1.0-service.xml \
     vendor.qti.hardware.wifidisplaysession-service.xml \
     adsprpcd \
+    cdsprpcd \
     cnss-daemon \
     diag-router \
     dspservice \
